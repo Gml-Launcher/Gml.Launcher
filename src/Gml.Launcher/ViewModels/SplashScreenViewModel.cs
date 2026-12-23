@@ -143,7 +143,7 @@ public class SplashScreenViewModel : WindowViewModelBase
             SentrySdk.CaptureException(exception);
         }
         ChangeState(_localizationService.GetString(SystemConstants.Launching), true);
-        await Task.Delay(500);
+        await Task.Delay(Math.Max(0, ResourceKeysDictionary.StartupDelayMs));
     }
 
     private async Task<bool> ValidateToken(AuthLauncherUser launcherUser)
