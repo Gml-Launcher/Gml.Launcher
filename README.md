@@ -10,8 +10,8 @@ The Minecraft Launcher is a user-friendly application designed to streamline the
 
 Before installing the GamerVII Launcher, ensure you have the following prerequisites:
 
-- **.NET 8.0 SDK:** You need to have .NET 8.0 SDK installed on your system. You can download it
-  from [Microsoft's official website](https://dotnet.microsoft.com/download/dotnet/8.0) or use a package manager
+- **.NET 10.0 SDK:** You need to have .NET 10.0 SDK installed on your system. You can download it
+  from [Microsoft's official website](https://dotnet.microsoft.com/download/dotnet/10.0) or use a package manager
   suitable for your operating system.
 
 - **Git:** Ensure Git is installed on your system. You can download it from
@@ -36,7 +36,7 @@ Before installing the GamerVII Launcher, ensure you have the following prerequis
 3. **Run the Launcher:**
    Once the project is built, you can run the launcher using the following command:
    ```bash
-   dotnet run --project path/to/your/project
+   dotnet run --project src/Gml.Launcher/Gml.Launcher.csproj
    ```
 
 ### Troubleshooting
@@ -55,7 +55,7 @@ To update the GamerVII Launcher to the latest version, navigate to the project d
 from the repository:
 
 ```bash
-git pull origin main
+git pull origin master
 git submodule update --recursive --remote
 dotnet build
 ```
