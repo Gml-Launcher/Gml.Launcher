@@ -47,5 +47,6 @@ public static class ResourceKeysDictionary
     public const string NewsEmptyContent = "NewsEmptyContent";
     public const string Host = "{{HOST}}";
     public const string SecondaryHost = "{{HOST_SECONDARY}}";
+    public const int StartupDelayMs = 250;
     public const string FolderName = "{{FOLDER_NAME}}";
 }
